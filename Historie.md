@@ -3,6 +3,8 @@
 ## 2020-12-02
 Pre-Release Version 1.2
 * Rage und Segnungen werden über Radiobuttons dargestellt
+* Ambitionen als Radiobuttons
+* Tooltips eingeführt
 
 Release Version 1.1
 * Layout aufgeräumt
