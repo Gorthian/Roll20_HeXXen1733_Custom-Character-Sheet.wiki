@@ -1,5 +1,4 @@
 Willkommen zu meinem Custom HeXXen 1733 Charaktersheet für Roll20
-![Sheet Preview](https://github.com/Gorthian/HeXXen1733_Custom_Character_Sheet/blob/main/HeXXen1733_by_Gorthian.png?raw=true)
 
 # Warum kein Community-Sheet?
 Es gibt bereits ein Community-Sheet für HeXXen1733 und leider erlaubt Roll20 lediglich ein Sheet je System.
