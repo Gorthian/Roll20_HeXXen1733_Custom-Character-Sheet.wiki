@@ -1,4 +1,7 @@
 # Historie
+## 2020-12-03
+Release Version 1.1b
+* Aus Copyright-Gründen Originalgrafiken entfernt
 
 ## 2020-12-02
 Pre-Release Version 1.2
