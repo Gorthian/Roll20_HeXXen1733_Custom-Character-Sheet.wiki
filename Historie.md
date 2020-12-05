@@ -1,4 +1,10 @@
 # Historie
+
+## 2020-12-05
+Release Version 1.2
+* Malusstufen sind jetzt der Standardwert für die Anzahl der Januswürfel
+* Die wichtigsten Werte werden auf jedem Reiter rechts angezeigt
+
 ## 2020-12-03
 Release Version 1.1b
 * Aus Copyright-Gründen Originalgrafiken entfernt
