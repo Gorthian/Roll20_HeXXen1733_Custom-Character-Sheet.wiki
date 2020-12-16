@@ -1,5 +1,10 @@
 # Historie
 
+## 2020-12-16
+Release Version 1.2.2
+* Lesbarkeit optimiert
+* Kleinere Bugfixes bei den automatischen Berechnungen
+
 ## 2020-12-13
 Release Version 1.2.1
 * Die Anzahl der Januswürfel kann jetzt inklusive Fokusierung, Heimtücke und weiteren manuellen Boni & Mali berechnet und vorbelegt werden.
