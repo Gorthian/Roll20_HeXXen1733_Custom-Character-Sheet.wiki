@@ -9,7 +9,7 @@ Es steht aber jedem frei mein Sheet für seine eigene HeXXen-Runde zu verwenden.
 Da es sich eben _nur_ um ein Custom Sheet handelt, muss der Ersteller des Spiels bei Roll20 leider um ein Premium-Abo verfügen.
 
 Außerdem verwendet mein Sheet für die Darstellung der speziellen HeXXenwürfel einige Würfeltabellen, die manuell im Spiel erstellt werden müssen.
-Eine genauere Anleitung dazu findet ihr hier: [Würfeltabelle](Würfeltabelle)
+Eine genauere Anleitung dazu findet ihr hier: [Würfeltabellen erstellen](https://github.com/Gorthian/HeXXen1733_Custom_Character_Sheet/wiki/W%C3%BCrfeltabellen-erstellen)
 
 # Ihr habt Verbesserungsvorschläge, Ideen oder Fragen?
 Immer her damit. Nutzt dazu am besten die [Issues](https://github.com/Gorthian/HeXXen1733_Custom_Character_Sheet/issues) hier bei Github.
