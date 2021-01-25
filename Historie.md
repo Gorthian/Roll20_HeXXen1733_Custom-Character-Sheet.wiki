@@ -1,5 +1,11 @@
 # Historie
 
+## 2021-01-25
+Release Version 1.3
+* Lesbarkeit optimiert
+* Berechnungen werden auch beim Laden des Sheets ausgeführt
+* Standardwürfe direkt aus dem Sheet möglich
+
 ## 2020-12-16
 Release Version 1.2.2
 * Lesbarkeit optimiert
