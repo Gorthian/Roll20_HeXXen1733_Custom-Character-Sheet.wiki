@@ -1,0 +1,1 @@
+Das TokenMaster-Script zeigt die aktuellen Einflussstufen und Puffer LeP als Token Marker an.
