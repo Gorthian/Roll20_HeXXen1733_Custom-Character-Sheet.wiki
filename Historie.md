@@ -1,5 +1,9 @@
 # Historie
 
+## 2021-02-04
+Release Version 2.0
+* NSC-Ansicht für Banden- und Anführergegner
+
 ## 2021-01-25
 Release Version 1.3
 * Lesbarkeit optimiert
