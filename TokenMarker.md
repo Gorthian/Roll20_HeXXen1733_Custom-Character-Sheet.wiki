@@ -9,12 +9,12 @@ Dieser muss dann in der Form **ID::Name** im Skript eingetragen werden.
 
 Beispielcode für generische Tokens aus Roll20:
 
-`/* Puffer LeP */	var healthBuffer = "status_green";`
+/* Puffer LeP */	var healthBuffer = "status_green";
 
-`/* Äußerer Schaden */	var externalDamage = "status_arrowed";`
+/* Äußerer Schaden */	var externalDamage = "status_arrowed";
 
-`/* Innerer Schaden */	var internalDamage = "status_drink-me";`
+/* Innerer Schaden */	var internalDamage = "status_drink-me";
 
-`/* Malusstufen */	var malus = "status_broken-skull";`
+/* Malusstufen */	var malus = "status_broken-skull";
 
-`/* Lähmung */		var paralysis = "status_snail";`
+/* Lähmung */		var paralysis = "status_snail";
