@@ -1,5 +1,11 @@
 # Historie
 
+##2021-03-14
+Release Version 2.1
+* Diverse Bugfixes
+* Alle Zustände aus dem Regelwiki werden jetzt unterstützt
+* Vorbereitung für weitere rollenspezfische Ressourcen wie z.B. Konstruktionspunte
+
 ## 2021-02-04
 Release Version 2.0
 * NSC-Ansicht für Banden- und Anführergegner
