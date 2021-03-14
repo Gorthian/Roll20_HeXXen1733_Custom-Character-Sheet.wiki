@@ -1,6 +1,6 @@
 # Historie
 
-##2021-03-14
+## 2021-03-14
 Release Version 2.1
 * Diverse Bugfixes
 * Alle Zustände aus dem Regelwiki werden jetzt unterstützt
