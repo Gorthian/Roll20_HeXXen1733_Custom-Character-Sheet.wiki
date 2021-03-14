@@ -4,7 +4,7 @@
 Release Version 2.1
 * Diverse Bugfixes
 * Alle Zustände aus dem Regelwiki werden jetzt unterstützt
-* Vorbereitung für weitere rollenspezfische Ressourcen wie z.B. Konstruktionspunte
+* Vorbereitung für weitere rollenspezfische Ressourcen wie z.B. Konstruktionspunkte
 
 ## 2021-02-04
 Release Version 2.0
