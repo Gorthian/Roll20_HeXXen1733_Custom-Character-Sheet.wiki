@@ -16,6 +16,7 @@ Zusätzlich zum eigentlichen Charakter-Sheet stelle ich auch noch ein paar klein
 Diese können in den jeweiligen Spielen unter _Einstellungen -> API-Scripte_ eingefügt werden.
 Die Sheets funktionieren allerdings auch ohne die Skripte, falls man auf diese verzichten möchte.
 * [TokenMarker](https://github.com/Gorthian/HeXXen1733_Custom_Character_Sheet/wiki/TokenMarker)
+* [DefaultValues](https://github.com/Gorthian/HeXXen1733_Custom_Character_Sheet/wiki/DefaultValues)
 
 # Ihr habt Verbesserungsvorschläge, Ideen oder Fragen?
 Immer her damit. Nutzt dazu am besten die [Issues](https://github.com/Gorthian/HeXXen1733_Custom_Character_Sheet/issues) hier bei Github.
