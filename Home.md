@@ -1,3 +1,8 @@
+**********************************************************************************************************************
+# Die Arbeiten an diesem Bogen sind eingestellt worden.                                                           
+# Weitere Infos dazu hier: [Forum](https://github.com/Gorthian/HeXXen1733_Custom_Character_Sheet/discussions/49)  
+**********************************************************************************************************************
+
 Willkommen zu meinem Custom HeXXen 1733 Charaktersheet für Roll20
 
 # Warum kein Community-Sheet?
